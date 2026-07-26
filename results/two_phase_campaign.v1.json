@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "status": "diagnostic_only",
+  "campaign_date": "2026-07-11",
+  "method": {
+    "kind": "solid-liquid direct coexistence",
+    "atoms": 432,
+    "equilibration_ps": 3.0,
+    "production_ps": 14.0,
+    "seed_order_minimum": 0.15,
+    "order_parameter": "in-plane chlorine-sublattice structure factor"
+  },
+  "observations": [
+    {
+      "system": "NaCl",
+      "temperature_K": 1025,
+      "replica": 1,
+      "seed_order": 0.20556,
+      "post_equilibration_order": 0.10705,
+      "order_slope_per_ps": 0.0162067,
+      "classification": "valid_freezing"
+    },
+    {
+      "system": "KCl",
+      "temperature_K": 1000,
+      "replica": 1,
+      "seed_order": 0.16349,
+      "post_equilibration_order": 0.01406,
+      "order_slope_per_ps": 0.0001759,
+      "classification": "interface_collapse"
+    },
+    {
+      "system": "KCl",
+      "temperature_K": 1050,
+      "replica": 1,
+      "seed_order": 0.16349,
+      "post_equilibration_order": 0.00213,
+      "order_slope_per_ps": 0.0001941,
+      "classification": "interface_collapse"
+    },
+    {
+      "system": "NaCl-KCl",
+      "composition": {"NaCl": 0.5, "KCl": 0.5},
+      "temperature_K": 850,
+      "replica": 1,
+      "seed_order": 0.1749,
+      "post_equilibration_order": 0.13346,
+      "order_slope_per_ps": 0.0100794,
+      "classification": "valid_freezing"
+    },
+    {
+      "system": "NaCl-KCl",
+      "composition": {"NaCl": 0.5, "KCl": 0.5},
+      "temperature_K": 850,
+      "replica": 2,
+      "seed_order": 0.1749,
+      "post_equilibration_order": 0.0457,
+      "order_slope_per_ps": -0.0043869,
+      "classification": "interface_collapse"
+    },
+    {
+      "system": "NaCl-KCl",
+      "composition": {"NaCl": 0.5, "KCl": 0.5},
+      "temperature_K": 875,
+      "replica": 1,
+      "seed_order": 0.1749,
+      "post_equilibration_order": 0.11471,
+      "order_slope_per_ps": 0.0007231,
+      "classification": "valid_near_stationary"
+    },
+    {
+      "system": "NaCl-KCl",
+      "composition": {"NaCl": 0.5, "KCl": 0.5},
+      "temperature_K": 900,
+      "replica": 1,
+      "seed_order": 0.1749,
+      "post_equilibration_order": 0.00219,
+      "order_slope_per_ps": -0.0002611,
+      "classification": "interface_collapse"
+    },
+    {
+      "system": "NaCl-KCl",
+      "composition": {"NaCl": 0.5, "KCl": 0.5},
+      "temperature_K": 900,
+      "replica": 2,
+      "seed_order": 0.1749,
+      "post_equilibration_order": 0.0078,
+      "order_slope_per_ps": -0.00013,
+      "classification": "interface_collapse"
+    }
+  ],
+  "interpretation": {
+    "mixture_transition_K": [875, 900],
+    "evidence_consistent_with_depression_relative_to_NaCl": true,
+    "sufficient_to_validate_chloride_chemistry": false,
+    "supports_quantitative_depression_relative_to_KCl": false,
+    "LiCl_status": "interface protocol unresolved"
+  },
+  "limitations": [
+    "Single trained model",
+    "Sparse temperature grid and replica count",
+    "KCl lower bracket absent from the retained campaign",
+    "No thorium-bearing composition in this diagnostic",
+    "Model weights and reference data are not distributed"
+  ]
+}
